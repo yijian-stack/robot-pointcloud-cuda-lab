@@ -1,0 +1,7 @@
+backend,num_points,mean_ms,speedup_vs_cpu
+cpu_reference,50000,1.7474,1.0000
+custom_cuda,50000,0.2266,7.7102
+cpu_reference,200000,11.8668,1.0000
+custom_cuda,200000,0.4205,28.2221
+cpu_reference,800000,26.1924,1.0000
+custom_cuda,800000,1.3771,19.0202
